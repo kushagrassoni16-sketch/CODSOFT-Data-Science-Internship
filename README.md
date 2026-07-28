@@ -1,2 +1,23 @@
 # CODSOFT-Data-Science-Internship
 Welcome to my CODSOFT Data Science Internship Portfolio! In this repository, you will find a collection of projects that I have completed during my internship at CODSOFT. Each project showcases my skills in data analysis, machine learning, and problem-solving.
+### DATA SCIENCE TASKS:
+
+* **TASK 1: TITANIC SURVIVAL PREDICTION**
+  - SOURCE: https://www.kaggle.com/datasets/yasserh/titanic-dataset/
+  - TASK: Use the Titanic dataset to build a model that predicts whether a passenger on the Titanic survived or not. This is a classic beginner project with readily available data. The dataset typically used for this project contains information about individual passengers, such as their age, gender, ticket class, fare, cabin, and whether or not they survived.
+  - [Github Link](https://github.com/kushagrassoni16-sketch/CODSOFT-Data-Science-Internship/tree/main/TITANIC%20SURVIVAL%20PREDICTION/files)
+
+* **TASK 2: MOVIE RATING PREDICTION WITH PYTHON**
+  - SOURCE: https://www.kaggle.com/datasets/adrianmcmahon/imdb-india-movies
+  - TASK: Build a model that predicts the rating of a movie based on features like genre, director, and actors. You can use regression techniques to tackle this problem. The goal is to analyze historical movie data and develop a model that accurately estimates the rating given to a movie by users or critics. Movie Rating Prediction project enables you to explore data analysis, preprocessing, feature engineering, and machine learning modeling techniques. It provides insights into the factors that influence movie ratings and allows you to build a model that can estimate the ratings of movies accurately.
+  - [Github Link](https://github.com/kushagrassoni16-sketch/CODSOFT-Data-Science-Internship/tree/main/MOVIE%20RATING%20PREDICTION%20WITH%20PYTHON)
+
+* **TASK 3: IRIS FLOWER CLASSIFICATION**
+  - SOURCE: https://www.kaggle.com/datasets/arshid/iris-flower-dataset
+  - TASK: The Iris flower dataset consists of three species: setosa, versicolor, and virginica. These species can be distinguished based on their measurements. Now, imagine that you have the measurements of Iris flowers categorized by their respective species. Your objective is to train a machine learning model that can learn from these measurements and accurately classify the Iris flowers into their respective species. Use the Iris dataset to develop a model that can classify iris
+flowers into different species based on their sepal and petal measurements. This dataset is widely used for introductory classification tasks.
+  - [Github Link](https://github.com/kushagrassoni16-sketch/CODSOFT-Data-Science-Internship/tree/main/IRIS%20FLOWER%20CLASSIFICATION) 
+ 
+### CONCLUSION: 
+
+The Codsoft Data Science Internship has been an enriching experience, providing me with the skills and knowledge to tackle real-world data challenges. I am grateful for the opportunity to contribute to meaningful projects and look forward to applying these skills in future endeavors.
