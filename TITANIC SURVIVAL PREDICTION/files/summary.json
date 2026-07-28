@@ -1,0 +1,8 @@
+{
+  "best_model": "Logistic Regression",
+  "test_accuracy": 0.8324022346368715,
+  "roc_auc": 0.8650856389986825,
+  "n_train": 712,
+  "n_test": 179,
+  "n_features": 24
+}
